@@ -630,7 +630,6 @@ class Extension {
                 {
                     opcode: 'blank',
                     text: 'blank object',
-                    hideFromPalette: true,
                     ...dogeiscutObject.Block,
                 },
                 {

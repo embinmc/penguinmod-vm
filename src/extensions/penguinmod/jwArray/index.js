@@ -504,7 +504,6 @@ class Extension {
                 {
                     opcode: 'blank',
                     text: 'blank array',
-                    hideFromPalette: true,
                     ...jwArray.Block
                 },
                 {
