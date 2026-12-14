@@ -84,6 +84,11 @@ const style = `
     border: 1px solid var(--ui-black-transparent);
     border-radius: 4px;
     box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+    font-size: 0.8em;
+    tab-size: 4;
+    word-wrap: break-word;
+    white-space: pre-wrap;
 }
 `
 
